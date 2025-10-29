@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+    color: white;
+}
+#main{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#watch{
+    position: relative;
+    height: 550px;
+    width: 600px;
+    background: url('./clock.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#hour{
+    position: absolute;
+    width: 200px;
+}
+#minute{
+    position: absolute;
+    width: 250px;
+}
+#seconds{
+    position: absolute;
+    width: 300px;
+}
